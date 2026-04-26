@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Birthday Mahek ❤️</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Inter:wght@300;400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+</head>
+<body>
+
+  <!-- Fixed background layers -->
+  <div id="starfield-bg">
+    <div id="nebula-img"></div>
+    <video id="constellation-video" autoplay muted loop playsinline>
+      <source src="assets/constellation.mp4" type="video/mp4" />
+    </video>
+    <div id="star-layer-1" class="star-layer"></div>
+    <div id="star-layer-2" class="star-layer"></div>
+    <div id="star-layer-3" class="star-layer"></div>
+  </div>
+
+  <!-- Shooting stars -->
+  <div id="shooting-stars-container"></div>
+
+  <!-- Custom cursor (desktop only) -->
+  <div id="custom-cursor">
+    <svg width="24" height="24" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="6" fill="white" opacity="0.8"/>
+      <circle cx="12" cy="12" r="10" fill="none" stroke="white" stroke-width="1" opacity="0.3"/>
+    </svg>
+  </div>
+
+  <!-- Scrollable content -->
+  <main>
+
+    <!-- Hero -->
+    <section id="hero-section">
+      <h1 id="hero-title" class="font-great-vibes">Happy Birthday Mahek ❤️</h1>
+      <p id="hero-subtitle">✨ A sky full of wishes, just for you. ✨</p>
+      <div id="scroll-hint">
+        <span class="scroll-hint-text">Scroll to explore 🌠</span>
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none"
+             stroke="rgba(255,255,255,0.6)" stroke-width="2"
+             stroke-linecap="round" stroke-linejoin="round">
+          <polyline points="6 9 12 15 18 9"/>
+        </svg>
+      </div>
+    </section>
+
+    <!-- Message sections -->
+    <section class="message-section">
+      <p class="message-text font-great-vibes">🎉 May your day be filled with joy and laughter 😄🎊</p>
+    </section>
+    <section class="message-section">
+      <p class="message-text font-great-vibes">🌟 Wishing you a year as bright as You. ✨💫</p>
+    </section>
+    <section class="message-section">
+      <p class="message-text font-great-vibes">💖 You are the most wonderful person in the world and my bestest friend of all time. Certainly I'm not anyone to you. 🥹🫶</p>
+    </section>
+    <section class="message-section">
+      <p class="message-text font-great-vibes">🌙 May all your dreams come true — not the scariest ones but the prettiest ones. 🦋🌸</p>
+    </section>
+    <section class="message-section">
+      <p class="message-text font-great-vibes">🩷 Can keep writing but not want to bore you anymore. Have a safe, healthy, and happy year ahead. You will always remain special to me. 🌺💝</p>
+    </section>
+
+    <!-- Finale -->
+    <section id="finale-section">
+      <div id="falling-star">
+        <div id="star-tail"></div>
+      </div>
+      <div id="particles-container"></div>
+      <div id="catch-instruction">
+        <p>🌠 Catch the star to make a wish ⭐</p>
+      </div>
+      <div id="final-message">
+        <h2 class="font-great-vibes">✨ Your wish has been heard. 🌠</h2>
+        <p class="font-great-vibes">🎂 Happy Birthday Mahek ❤️ 🎉</p>
+        <div id="final-dots"></div>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
